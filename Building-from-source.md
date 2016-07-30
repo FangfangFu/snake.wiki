@@ -92,4 +92,4 @@ Open up the windows command prompt (if you do a windows search for "cmd", it wil
 
 ### Running snake
 
-Now that the project is built, while still having the command prompt open, type in "snakefu" and press enter(behind snakefu allow two arguments: grid number and move time for 1 unit as milliseconds). Alternatively, you can go to C:/"Your directories"/snake/bin and double click the "snakefu.exe" file.
+Now that the project is built, while still having the command prompt open, type in "snakefu" and press enter(After snakefu, allow two arguments: grid number and move time for 1 unit as milliseconds). Alternatively, you can go to C:/"Your directories"/snake/bin and double click the "snakefu.exe" file.
