@@ -81,7 +81,7 @@ Next, click "Configure". A popup will appear asking to specify the generator for
 
 Click "Finish" and it should configure correctly. Finally, click "Generate" which creates the Makefile for you to build your project with!
 
-![](https://github.com/FangfangFu/snake/blob/master/doc/Cmake1.PNG)
+![](https://github.com/FangfangFu/snake/blob/master/doc/Cmake3.PNG)
 
 ## Build snake
 
