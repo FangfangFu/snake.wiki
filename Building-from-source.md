@@ -69,16 +69,24 @@ CMake makes things a lot easier by automating the hard part of creating a Makefi
 Where is the source code: C:/"Your directories"/snake
 Where to build the binaries: C:/"Your directories"/snake/bin
 Next, click "Configure". A popup will appear asking to specify the generator for the this project. Select "Unix Makefiles" and "Specify native compilers" then click "Next". For compilers, enter the following,
+
 ![](https://github.com/FangfangFu/snake/blob/master/doc/Cmake1.PNG)
-C: C:/mingw64/bin/gcc.exe
-C++: C:/mingw64/bin/g++.exe
+
+* C: C:/mingw64/bin/gcc.exe
+* C++: C:/mingw64/bin/g++.exe
+
 ![](https://github.com/FangfangFu/snake/blob/master/doc/Cmake2.PNG)
+
 Click "Finish" and it should configure correctly. Finally, click "Generate" which creates the Makefile for you to build your project with!
+
 ![](https://github.com/FangfangFu/snake/blob/master/doc/Cmake1.PNG)
+
 ## Build snake
 
 Open up the windows command prompt (if you do a windows search for "cmd", it will show up as the first entry). Navigate to the build directory by entering in "cd C:/"Your directories"/snake/bin". Type in "make", press enter, and watch your project be built!
+
 ![](https://github.com/FangfangFu/snake/blob/master/doc/ComplieSnake.PNG)
-Running snake
+
+## Running snake
 
 Now that the project is built, while still having the command prompt open, type in "snakefu" and press enter(behind snakefu allow two arguments: grid number and move time for 1 unit as milliseconds). Alternatively, you can go to C:/"Your directories"/snake/bin and double click the "snakefu.exe" file.
