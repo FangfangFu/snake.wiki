@@ -18,6 +18,7 @@ We'll start with the compiler. Depending on whether you are running 32-bit or 64
 
 * [32-bit Windows GCC](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.9.2/threads-posix/dwarf/i686-4.9.2-release-posix-dwarf-rt_v4-rev2.7z/download)
 * [64-bit Windows GCC](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/4.9.2/threads-posix/seh/x86_64-4.9.2-release-posix-seh-rt_v4-rev2.7z/download)
+
 After downloading, extract the folder to your C:/ drive. You should now see a folder named C:/mingw64, which contains your compiler. Next we need to add make.exe to the compiler folder.
 
 ## Make for Windows
