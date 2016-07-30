@@ -28,6 +28,7 @@ Navigate to the C:\mingw64\bin folder. This folder contains all the compiler pro
 * [libiconv2.dll, and libintl3.dll(make dependencies)](https://sourceforge.net/projects/gnuwin32/files/make/3.81/make-3.81-dep.zip/download?use_mirror=heanet&download=)
 
 Now that you now have both the compiler and Make, you need to add them to Window's PATH variable. The PATH variable tells Window's where all programs are located, which is why we want to add the compiler and Make to it. To modify Window's PATH variable, right click on "My Computer" (or "This PC" in the file explorer window), and click "Properties". From there, click "Advanced system settings", then click the "Advanced" tab, then the "Environment Variables..." button, then under System variables, find "Path", click it, click "Edit...", and finally add ";C:\mingw64\bin" to the end. Click OK to exit out (don't click cancel).
+
 ![](https://github.com/FangfangFu/snake/blob/master/doc/Path.PNG)
 
 ## CMake
