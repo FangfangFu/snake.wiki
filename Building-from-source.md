@@ -34,8 +34,9 @@ Now that you now have both the compiler and Make, you need to add them to Window
 
 ### CMake
 
-CMake automates the creation of a Makefile, which is what your make.exe uses to build your project. Click the following link and install CMake,
-[CMake Installer](http://www.cmake.org/files/v3.2/cmake-3.2.2-win32-x86.exe)
+CMake automates the creation of a Makefile, which is what your make.exe uses to build your project. Click the following link and install CMake:
+
+* [CMake Installer](http://www.cmake.org/files/v3.2/cmake-3.2.2-win32-x86.exe)
 
 ## Step 2: Download the source code and SFML library
 
