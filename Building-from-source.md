@@ -50,8 +50,8 @@ Grab a copy of the source code and extract to anywhere on your computer.
 
 SFML is the only library dependency for snake. We're going to need to download the version of SFML that is compatible with our compiler. Choose from the two download links below depending on which compiler you selected earlier. For 32-bit compiler, the compiler version is GCC 4.9.2 and uses DWARF2, so you will select "GCC 4.9.2 MinGW (DW2) - 32-bit". For the 64-bit compiler, the compiler version is GCC 4.9.2 and uses SEH, so you will select "GCC 4.9.2 MinGW (SEH) - 64-bit".
 
-[GCC 4.9.2 MinGW (DW2) - 32-bit](http://www.sfml-dev.org/files/SFML-2.3-windows-gcc-4.9.2-mingw-32-bit.zip)
-[GCC 4.9.2 MinGW (SEH) - 64-bit](http://www.sfml-dev.org/files/SFML-2.3-windows-gcc-4.9.2-mingw-64-bit.zip)
+* [GCC 4.9.2 MinGW (DW2) - 32-bit](http://www.sfml-dev.org/files/SFML-2.3-windows-gcc-4.9.2-mingw-32-bit.zip)
+* [GCC 4.9.2 MinGW (SEH) - 64-bit](http://www.sfml-dev.org/files/SFML-2.3-windows-gcc-4.9.2-mingw-64-bit.zip)
 
 Now that you have them downloaded, you'll need 3 things from the SFML zip file.
 
